@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Frontend</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Mi Tienda Online</h1>
+
+        <!-- NAV -->
+        <nav>
+            <ul class="nav-list">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#reseñas">Reseñas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- HERO -->
+        <section id="inicio" class="hero">
+            <h2>Bienvenido a nuestra tienda</h2>
+            <p>Diseño responsive utilizando HTML y CSS.</p>
+        </section>
+
+        <!-- PRODUCTOS -->
+        <section id="productos">
+            <h2>Productos</h2>
+
+            <div class="productos-container">
+
+                <div class="card">
+                    <img src="./img/producto1.jpg" alt="Producto 1">
+                    <h3>Producto 1</h3>
+                    <p>Descripción breve del producto.</p>
+                </div>
+
+                <div class="card">
+                    <img src="./img/producto2.jpg" alt="Producto 2">
+                    <h3>Producto 2</h3>
+                    <p>Descripción breve del producto.</p>
+                </div>
+
+                <div class="card">
+                    <img src="./img/producto3.jpg" alt="Producto 3">
+                    <h3>Producto 3</h3>
+                    <p>Descripción breve del producto.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- RESEÑAS -->
+        <section id="reseñas">
+            <h2>Reseñas</h2>
+
+            <div class="reseñas-grid">
+
+                <div class="reseña">
+                    <h3>Cliente 1</h3>
+                    <p>Excelente atención y productos.</p>
+                </div>
+
+                <div class="reseña">
+                    <h3>Cliente 2</h3>
+                    <p>Muy recomendable.</p>
+                </div>
+
+                <div class="reseña">
+                    <h3>Cliente 3</h3>
+                    <p>Diseño moderno y responsive.</p>
+                </div>
+
+                <div class="reseña">
+                    <h3>Cliente 4</h3>
+                    <p>Entrega rápida y segura.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- MULTIMEDIA -->
+        <section id="multimedia">
+            <h2>Video de Presentación</h2>
+
+            <video controls width="100%">
+                <source src="./video/demo.mp4" type="video/mp4">
+                Tu navegador no soporta videos.
+            </video>
+
+           
+            
+            <iframe width="100%" height="400"
+            src="https://www.youtube.com/embed/VIDEO_ID"
+            title="YouTube video player"
+            allowfullscreen></iframe>
+    
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto">
+            <h2>Contacto</h2>
+
+            <<form action="https://formspree.io/f/xaqvawyp" method="POST">
+  <label>
+    Your email:
+    <input type="email" name="email">
+  </label>
+  <label>
+    Your message:
+    <textarea name="message"></textarea>
+  </label>
+  
+  <button type="submit">Send</button>
+</form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Mi Tienda Online</p>
+    </footer>
+
+</body>
+</html>
